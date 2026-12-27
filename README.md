@@ -16,7 +16,7 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 
 ---
 
-## Technical Skills
+## 💻 Technical Skills
 
 | Category | Technologies |
 | :--- | :--- |
@@ -24,9 +24,11 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 | **Data Analysis** | NumPy, Pandas |
 | **Data Visualization** | Matplotlib, Seaborn |
 | **Machine Learning** | Scikit-learn |
-| **Tools** | VS Code, Google Colab, Jupyter Notebook |
+| **Web App Development** | Streamlit |
+| **Tools & IDEs** | VS Code, Google Colab, Jupyter Notebook |
 | **Version Control** | Git, GitHub |
 
+---
 ---
 
 Streamlit for the user interface.
