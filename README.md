@@ -28,6 +28,7 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 \| \*\*Version Control\*\* | Git, GitHub |\
 \
 \---\
+\
 
 \## 🚀 Featured Projects\
 \
