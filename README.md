@@ -52,6 +52,12 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 
 ---
 
+## 📚 Learning Repository
+All of my structured practice notebooks, exercises, and notes live in one place:
+👉 **[Vikram957/Learning](https://github.com/Vikram957/Learning)** — Covering Python, NumPy, Pandas, Matplotlib, Seaborn, and Machine Learning.
+
+---
+
 ## 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
