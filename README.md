@@ -2,29 +2,34 @@ Vikram Singh
 
 Aspiring AI/ML Engineer | Python | Machine Learning | Data Science
 
-Final-year B.Tech Computer Science student passionate about Artificial Intelligence, Machine Learning, and building intelligent applications using Python.
+Final-year B.Tech Computer Science student with an interest in Data Science, Machine Learning, and Artificial Intelligence. Passionate about using Python and data-driven approaches to solve real-world problems.
+
 
 ---
 
 About Me
 
-- Currently learning Machine Learning and exploring Artificial Intelligence technologies.
+- Currently learning Machine Learning and exploring AI technologies.
 - Hands-on experience with Python and Exploratory Data Analysis (EDA).
-- Interested in developing predictive models and intelligent applications.
+- Interested in data analysis, predictive modeling, and intelligent applications.
 - Building practical projects to strengthen my technical and problem-solving skills.
-- Aspiring to become an AI/ML Engineer.
+- Aspiring to build a career as a Data Scientist or AI/ML Engineer.
+
 
 ---
 
 Technical Skills
 
-Category| Technologies
-Programming| Python
-Data Analysis| NumPy, Pandas
-Data Visualization| Matplotlib, Seaborn
-Machine Learning| Scikit-learn
-Tools| VS Code, Google Colab, Jupyter Notebook
-Version Control| Git, GitHub
+Category	Technologies
+
+Programming	Python
+Data Analysis	NumPy, Pandas
+Data Visualization	Matplotlib, Seaborn
+Machine Learning	Scikit-learn
+Tools	VS Code, Google Colab, Jupyter Notebook
+Version Control	Git, GitHub
+
+
 
 ---
 
@@ -53,19 +58,24 @@ Featured Projects
 - Stone Paper Scissors
 - Quiz Game
 
+
 ---
 
 GitHub Statistics
 
-"GitHub Stats" (https://github-stats-extended.vercel.app/api?username=Vikram957&show_icons=true&theme=github_dark&hide_border=true)
+📊 GitHub Stats
 
-"Top Languages" (https://github-stats-extended.vercel.app/api/top-langs/?username=Vikram957&layout=compact&theme=github_dark&hide_border=true)
+GitHub Stats
+
+Top Languages
+
 
 ---
 
 Connect
 
-- GitHub: "Vikram957" (https://github.com/Vikram957)
+- GitHub: Vikram957
+
 
 ---
 
