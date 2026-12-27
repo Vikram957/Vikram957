@@ -1,6 +1,7 @@
 Vikram Singh
 
-Aspiring Data Scientist | Machine Learning Enthusiast
+Vikram Singh
+Aspiring AI/ML Engineer | Python | Machine Learning | Data Science
 
 Final-year B.Tech Computer Science student with an interest in Data Science, Machine Learning, and Artificial Intelligence. Passionate about using Python and data-driven approaches to solve real-world problems.
 
