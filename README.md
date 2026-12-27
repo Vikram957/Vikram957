@@ -52,16 +52,16 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 
 ---
 
-## 📊 GitHub Statistics
+## 🔥 GitHub Streak & Activity
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com?user=Vikram957&theme=tokyonight&hide_border=false" alt="Vikram957's GitHub Streak" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Vikram957&theme=github-dark-blue&ring=39D353&fire=39D353&currStreakLabel=39D353" alt="Vikram957's GitHub Streak" />
 </p>
 
+### 🟩 Contribution Calendar
 <p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vikram957&theme=tokyo-night" alt="Vikram957's Activity Graph" />
+  <img src="https://ghchart.rshah.org/39d353/Vikram957" alt="Vikram957's GitHub Contribution Chart" />
 </p>
-
 ---
 
 ## Connect
