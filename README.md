@@ -1,14 +1,12 @@
-Vikram Singh
+# Vikram Singh
 
-
-Aspiring AI/ML Engineer | Python | Machine Learning | Data Science
+**Aspiring AI/ML Engineer | Python | Machine Learning | Data Science**
 
 Final-year B.Tech Computer Science student with an interest in Data Science, Machine Learning, and Artificial Intelligence. Passionate about using Python and data-driven approaches to solve real-world problems.
 
-
 ---
 
-About Me
+## About Me
 
 - Currently learning Machine Learning and exploring AI technologies.
 - Hands-on experience with Python and Exploratory Data Analysis (EDA).
@@ -16,68 +14,57 @@ About Me
 - Building practical projects to strengthen my technical and problem-solving skills.
 - Aspiring to build a career as a Data Scientist or AI/ML Engineer.
 
+---
+
+## Technical Skills
+
+| Category | Technologies |
+| :--- | :--- |
+| **Programming** | Python |
+| **Data Analysis** | NumPy, Pandas |
+| **Data Visualization** | Matplotlib, Seaborn |
+| **Machine Learning** | Scikit-learn |
+| **Tools** | VS Code, Google Colab, Jupyter Notebook |
+| **Version Control** | Git, GitHub |
 
 ---
 
-Technical Skills
+## Featured Projects
 
-Category	Technologies
-
-Programming	Python
-Data Analysis	NumPy, Pandas
-Data Visualization	Matplotlib, Seaborn
-Machine Learning	Scikit-learn
-Tools	VS Code, Google Colab, Jupyter Notebook
-Version Control	Git, GitHub
-
-
-
----
-
-Featured Projects
-
-1. Personality Type Prediction
-
+### 1. Personality Type Prediction
 - Machine Learning classification project using Logistic Regression.
 - Predicts personality categories based on behavioral features.
 
-2. Python Voice Assistant
-
+### 2. Python Voice Assistant
 - Voice-controlled assistant built using Python.
 - Uses speech recognition and text-to-speech functionality.
 
-3. Library Management System
-
+### 3. Library Management System
 - Python application developed using Object-Oriented Programming.
 - Uses JSON for data storage and Streamlit for the user interface.
 
-4. Python Mini Projects
-
+### 4. Python Mini Projects
 - PDF Merger
 - UPI QR Code Generator
 - Number Guessing Game
 - Stone Paper Scissors
 - Quiz Game
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Vikram957&show_icons=true&theme=tokyonight" alt="Vikram957's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vikram957&layout=compact&theme=tokyonight" alt="Vikram957's Top Languages" height="165" />
+</p>
 
 ---
 
-GitHub Statistics
+## Connect
 
-📊 GitHub Stats
-
-GitHub Stats
-
-Top Languages
-
+- **GitHub:** [Vikram957](https://github.com/Vikram957)
 
 ---
 
-Connect
-
-- GitHub: Vikram957
-
-
----
-
-Always learning, building, and improving.
+*Always learning, building, and improving.*
