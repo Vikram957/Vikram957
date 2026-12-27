@@ -29,7 +29,6 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 \
 \---\
 \
-
 \## 🚀 Featured Projects\
 \
 \### 1. Personality Type Prediction\
