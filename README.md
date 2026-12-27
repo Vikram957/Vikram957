@@ -52,14 +52,19 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vikram957&show_icons=true&theme=tokyonight" alt="Vikram957's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vikram957&layout=compact&theme=tokyonight" alt="Vikram957's Top Languages" height="165" />
-</p>
+## 📚 Learning Repository
+All of my structured practice notebooks, exercises, and notes live in one place:
+👉 **[Vikram957/Learning](https://github.com/Vikram957/Learning)** — Covering Python, NumPy, Pandas, Matplotlib, Seaborn, and Machine Learning.
 
 ---
+
+## 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## Connect
 
