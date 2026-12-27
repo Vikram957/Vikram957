@@ -29,24 +29,19 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 \
 \---\
 \
-Streamlit for the user interface.\
-\
-\## 🚀 Featured Projects\
+\## Featured Projects\
 \
 \### 1. Personality Type Prediction\
 \- Machine Learning classification project using Logistic Regression.\
 \- Predicts personality categories based on behavioral features.\
-\- [View Repository]\(https\://github.com/Vikram957/Personality-Type-Prediction)\
 \
 \### 2. Python Voice Assistant\
 \- Voice-controlled assistant built using Python.\
 \- Uses speech recognition and text-to-speech functionality.\
-\- [View Repository]\(https\://github.com/Vikram957/Python-Voice-Assistant-Project)\
 \
 \### 3. Library Management System\
 \- Python application developed using Object-Oriented Programming.\
 \- Uses JSON for data storage and Streamlit for the user interface.\
-\- [View Repository]\(https\://github.com/Vikram957/OOPs_project-Library-Management-System)\
 \
 \### 4. Python Mini Projects\
 \- PDF Merger\
@@ -54,7 +49,6 @@ Streamlit for the user interface.\
 \- Number Guessing Game\
 \- Stone Paper Scissors\
 \- Quiz Game\
-\- [View Repository]\(https\://github.com/Vikram957/Python-Mini-Projects.)\
 \
 \---\
 \
@@ -80,3 +74,5 @@ All of my structured practice notebooks, exercises, and notes live in one place:
 \---\
 \
 \*Always learning, building, and improving.\*\
+
+is this looking professional or not
