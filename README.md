@@ -55,8 +55,11 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 ## 📊 GitHub Statistics
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vikram957&show_icons=true&theme=tokyonight" alt="Vikram957's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vikram957&layout=compact&theme=tokyonight" alt="Vikram957's Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Vikram957&theme=tokyonight&hide_border=false" alt="Vikram957's GitHub Streak" height="165" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vikram957&theme=tokyo-night" alt="Vikram957's Activity Graph" />
 </p>
 
 ---
