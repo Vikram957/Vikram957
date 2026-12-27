@@ -29,6 +29,8 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 \
 \---\
 \
+Streamlit for the user interface.\
+\
 \## 🚀 Featured Projects\
 \
 \### 1. Personality Type Prediction\
@@ -60,21 +62,15 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 All of my structured practice notebooks, exercises, and notes live in one place:\
 👉 \*\*[Vikram957/Learning]\(https\://github.com/Vikram957/Learning)\*\* — Covering Python, NumPy, Pandas, Matplotlib, Seaborn, and Machine Learning.\
 \
-\---
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
+\---\
+\
+\## 🛠️ Tech Stack\
+![Python]\(https\://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)\
+![NumPy]\(https\://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)\
+![Pandas]\(https\://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)\
+![Scikit-Learn]\(https\://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)\
+![Jupyter]\(https\://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)\
+![Git]\(https\://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)\
 \---\
 \
 \## Connect\
