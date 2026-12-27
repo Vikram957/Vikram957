@@ -59,7 +59,6 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Vikram957&show_icons=true&theme=github_dark&hide_border=true)
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Vikram957&layout=compact&theme=github_dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vikram957&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
