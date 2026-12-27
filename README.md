@@ -14,20 +14,21 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 \- Building practical projects to strengthen my technical and problem-solving skills.\
 \- Aspiring to build a career as a Data Scientist or AI/ML Engineer.\
 \
-
-## 💻 Technical Skills
-
-| Category | Technologies |
-| :--- | :--- |
-| **Programming** | Python |
-| **Data Analysis** | NumPy, Pandas |
-| **Data Visualization** | Matplotlib, Seaborn |
-| **Machine Learning** | Scikit-learn |
-| **Web App Development** | Streamlit |
-| **Tools & IDEs** | VS Code, Google Colab, Jupyter Notebook |
-| **Version Control** | Git, GitHub |
-
----
+\---\
+\
+\## Technical Skills\
+\
+\| Category | Technologies |\
+\| :--- | :--- |\
+\| \*\*Programming\*\* | Python |\
+\| \*\*Data Analysis\*\* | NumPy, Pandas |\
+\| \*\*Data Visualization\*\* | Matplotlib, Seaborn |\
+\| \*\*Machine Learning\*\* | Scikit-learn |\
+\| \*\*Tools\*\* | VS Code, Google Colab, Jupyter Notebook |\
+\| \*\*Version Control\*\* | Git, GitHub |\
+\
+\---\
+\
 
 \## 🚀 Featured Projects\
 \
