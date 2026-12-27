@@ -14,8 +14,7 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 \- Building practical projects to strengthen my technical and problem-solving skills.\
 \- Aspiring to build a career as a Data Scientist or AI/ML Engineer.\
 \
-\---\
-\
+
 ## 💻 Technical Skills
 
 | Category | Technologies |
