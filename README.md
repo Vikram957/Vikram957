@@ -52,16 +52,13 @@ Final-year B.Tech Computer Science student with an interest in Data Science, Mac
 
 ---
 
-## 🔥 GitHub Streak & Activity
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=Vikram957&theme=github-dark-blue&ring=39D353&fire=39D353&currStreakLabel=39D353" alt="Vikram957's GitHub Streak" />
-</p>
-
-### 🟩 Contribution Calendar
-<p align="left">
-  <img src="https://ghchart.rshah.org/39d353/Vikram957" alt="Vikram957's GitHub Contribution Chart" />
-</p>
+## 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ---
 
 ## Connect
