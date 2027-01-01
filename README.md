@@ -51,7 +51,7 @@ A collection of Python projects developed to strengthen programming fundamentals
 - Number Guessing Game
 - Stone Paper Scissors
 - Quiz Game
-- [View Repository](https://github.com/Vikram957/Python-Mini-Projects)
+- [View Repository](https://github.com/Vikram957/Python-Mini-Projects.)
 
 ### 4. Personality Type Prediction
 - Machine Learning classification project using Logistic Regression.
